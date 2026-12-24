@@ -1,0 +1,1199 @@
+{
+ "bijgewerkt": "2026-12-24T10:43:00+01:00",
+ "lawine": 3,
+ "hoogte": {
+  "nu": [
+   {
+    "d": "2026-11-29",
+    "berg": 161,
+    "midden": 81,
+    "dal": 20,
+    "v": false
+   },
+   {
+    "d": "2026-12-05",
+    "berg": 140,
+    "midden": 70,
+    "dal": 20,
+    "v": false
+   },
+   {
+    "d": "2026-12-13",
+    "berg": 140,
+    "midden": 80,
+    "dal": 25,
+    "v": false
+   },
+   {
+    "d": "2026-12-18",
+    "berg": 137,
+    "midden": 68,
+    "dal": 0,
+    "v": false
+   },
+   {
+    "d": "2026-12-22",
+    "berg": 165,
+    "midden": null,
+    "dal": 15,
+    "v": false
+   },
+   {
+    "d": "2026-12-23",
+    "berg": 162,
+    "midden": null,
+    "dal": 15,
+    "v": false
+   },
+   {
+    "d": "2026-12-24",
+    "berg": 162,
+    "midden": 90,
+    "dal": 15,
+    "v": false
+   },
+   {
+    "d": "2026-12-25",
+    "berg": 162,
+    "midden": 90,
+    "dal": 15,
+    "v": true
+   },
+   {
+    "d": "2026-12-26",
+    "berg": 162,
+    "midden": 90,
+    "dal": 15,
+    "v": true
+   },
+   {
+    "d": "2026-12-27",
+    "berg": 169,
+    "midden": 97,
+    "dal": 18,
+    "v": true
+   },
+   {
+    "d": "2026-12-28",
+    "berg": 169,
+    "midden": 97,
+    "dal": 18,
+    "v": true
+   },
+   {
+    "d": "2026-12-29",
+    "berg": 169,
+    "midden": 97,
+    "dal": 18,
+    "v": true
+   },
+   {
+    "d": "2026-12-30",
+    "berg": 191,
+    "midden": 116,
+    "dal": 18,
+    "v": true
+   },
+   {
+    "d": "2026-12-31",
+    "berg": 204,
+    "midden": 129,
+    "dal": null,
+    "v": true
+   }
+  ],
+  "vorig": [
+   {
+    "d": "2025-11-25",
+    "berg": 140,
+    "midden": 80,
+    "dal": 20,
+    "v": false
+   },
+   {
+    "d": "2025-11-27",
+    "berg": 155,
+    "midden": 98,
+    "dal": 30,
+    "v": false
+   },
+   {
+    "d": "2025-12-12",
+    "berg": 137,
+    "midden": 85,
+    "dal": 25,
+    "v": false
+   },
+   {
+    "d": "2025-12-19",
+    "berg": 132,
+    "midden": 63,
+    "dal": 20,
+    "v": false
+   },
+   {
+    "d": "2025-12-25",
+    "berg": 122,
+    "midden": 60,
+    "dal": 20,
+    "v": false
+   },
+   {
+    "d": "2026-01-01",
+    "berg": 119,
+    "midden": 60,
+    "dal": 20,
+    "v": false
+   },
+   {
+    "d": "2026-01-08",
+    "berg": 119,
+    "midden": 60,
+    "dal": 20,
+    "v": false
+   },
+   {
+    "d": "2026-01-11",
+    "berg": 188,
+    "midden": 135,
+    "dal": 65,
+    "v": false
+   },
+   {
+    "d": "2026-01-16",
+    "berg": 168,
+    "midden": 106,
+    "dal": 45,
+    "v": false
+   },
+   {
+    "d": "2026-01-24",
+    "berg": 176,
+    "midden": 105,
+    "dal": 48,
+    "v": false
+   },
+   {
+    "d": "2026-01-29",
+    "berg": 191,
+    "midden": 120,
+    "dal": 53,
+    "v": false
+   },
+   {
+    "d": "2026-02-06",
+    "berg": 191,
+    "midden": 120,
+    "dal": 50,
+    "v": false
+   },
+   {
+    "d": "2026-02-13",
+    "berg": 200,
+    "midden": 160,
+    "dal": 50,
+    "v": false
+   },
+   {
+    "d": "2026-02-17",
+    "berg": 295,
+    "midden": 208,
+    "dal": 50,
+    "v": false
+   },
+   {
+    "d": "2026-02-20",
+    "berg": 295,
+    "midden": 215,
+    "dal": 60,
+    "v": false
+   },
+   {
+    "d": "2026-02-27",
+    "berg": 269,
+    "midden": 180,
+    "dal": 40,
+    "v": false
+   },
+   {
+    "d": "2026-03-06",
+    "berg": 260,
+    "midden": 170,
+    "dal": 40,
+    "v": false
+   },
+   {
+    "d": "2026-03-14",
+    "berg": 256,
+    "midden": 163,
+    "dal": 35,
+    "v": false
+   },
+   {
+    "d": "2026-03-20",
+    "berg": 262,
+    "midden": 170,
+    "dal": 45,
+    "v": false
+   },
+   {
+    "d": "2026-03-27",
+    "berg": 274,
+    "midden": 177,
+    "dal": 45,
+    "v": false
+   },
+   {
+    "d": "2026-04-04",
+    "berg": 261,
+    "midden": 161,
+    "dal": 45,
+    "v": false
+   },
+   {
+    "d": "2026-04-11",
+    "berg": 235,
+    "midden": 125,
+    "dal": 30,
+    "v": false
+   }
+  ]
+ },
+ "vers": [
+  {
+   "d": "2026-12-19",
+   "cm": 15,
+   "v": false
+  },
+  {
+   "d": "2026-12-20",
+   "cm": 20,
+   "v": false
+  },
+  {
+   "d": "2026-12-21",
+   "cm": 18,
+   "v": false
+  },
+  {
+   "d": "2026-12-22",
+   "cm": 0,
+   "v": false
+  },
+  {
+   "d": "2026-12-23",
+   "cm": 0,
+   "v": false
+  },
+  {
+   "d": "2026-12-24",
+   "cm": 0,
+   "v": false
+  },
+  {
+   "d": "2026-12-25",
+   "cm": 0.1,
+   "v": true
+  },
+  {
+   "d": "2026-12-26",
+   "cm": 0,
+   "v": true
+  },
+  {
+   "d": "2026-12-27",
+   "cm": 7,
+   "v": true
+  },
+  {
+   "d": "2026-12-28",
+   "cm": 0,
+   "v": true
+  },
+  {
+   "d": "2026-12-29",
+   "cm": 0,
+   "v": true
+  },
+  {
+   "d": "2026-12-30",
+   "cm": 19,
+   "v": true
+  },
+  {
+   "d": "2026-12-31",
+   "cm": 13,
+   "v": true
+  }
+ ],
+ "temp": [
+  {
+   "d": "2026-12-23",
+   "berg": [
+    -9,
+    -9
+   ],
+   "midden": null,
+   "dal": [
+    -4,
+    -4
+   ],
+   "v": false
+  },
+  {
+   "d": "2026-12-24",
+   "berg": [
+    -5,
+    -4
+   ],
+   "midden": [
+    -2,
+    1
+   ],
+   "dal": [
+    -1,
+    2
+   ],
+   "v": false
+  },
+  {
+   "d": "2026-12-25",
+   "berg": [
+    -3,
+    -1
+   ],
+   "midden": [
+    -4,
+    2
+   ],
+   "dal": [
+    -1,
+    5
+   ],
+   "v": true
+  },
+  {
+   "d": "2026-12-26",
+   "berg": [
+    3,
+    4
+   ],
+   "midden": [
+    1,
+    5
+   ],
+   "dal": [
+    2,
+    6
+   ],
+   "v": true
+  },
+  {
+   "d": "2026-12-27",
+   "berg": [
+    -15,
+    -9
+   ],
+   "midden": [
+    -9,
+    1
+   ],
+   "dal": [
+    -9,
+    2
+   ],
+   "v": true
+  },
+  {
+   "d": "2026-12-28",
+   "berg": [
+    -5,
+    -3
+   ],
+   "midden": [
+    -4,
+    -1
+   ],
+   "dal": null,
+   "v": true
+  },
+  {
+   "d": "2026-12-29",
+   "berg": null,
+   "midden": [
+    -7,
+    -5
+   ],
+   "dal": null,
+   "v": true
+  },
+  {
+   "d": "2026-12-30",
+   "berg": null,
+   "midden": [
+    -8,
+    -5
+   ],
+   "dal": null,
+   "v": true
+  },
+  {
+   "d": "2026-12-31",
+   "berg": null,
+   "midden": [
+    -11,
+    -6
+   ],
+   "dal": null,
+   "v": true
+  }
+ ],
+ "pistes": {
+  "groen": [
+   9,
+   9
+  ],
+  "blauw": [
+   76,
+   78
+  ],
+  "rood": [
+   21,
+   33
+  ],
+  "zwart": [
+   8,
+   19
+  ]
+ },
+ "sectoren": [
+  {
+   "naam": "Montalbert",
+   "liften": [
+    {
+     "naam": "Adrets",
+     "type": "stoeltjeslift",
+     "van": 1800,
+     "tot": 1986,
+     "uren": "09:05–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Envers",
+     "type": "stoeltjeslift",
+     "van": 1795,
+     "tot": 2126,
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Gentil",
+     "type": "sleeplift",
+     "van": 1539,
+     "tot": 1612,
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Grangette",
+     "type": "sleeplift",
+     "van": 1356,
+     "tot": 1615,
+     "uren": "09:00–16:30",
+     "open": false,
+     "opm": "Te weinig sneeuw"
+    },
+    {
+     "naam": "Grenouilles",
+     "type": "sleeplift",
+     "van": 1940,
+     "tot": 1969,
+     "uren": "09:05–16:15",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Montalbert",
+     "type": "gondel",
+     "van": 1359,
+     "tot": 1979,
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Montalbert",
+     "type": "sleeplift",
+     "van": 1360,
+     "tot": 1409,
+     "uren": "09:00–16:40",
+     "open": false,
+     "opm": "Te weinig sneeuw"
+    },
+    {
+     "naam": "Roche",
+     "type": "stoeltjeslift",
+     "van": 1522,
+     "tot": 2121,
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    }
+   ]
+  },
+  {
+   "naam": "Aime 2000",
+   "liften": [
+    {
+     "naam": "Aime la Plagne",
+     "type": "sleeplift",
+     "van": 2060,
+     "tot": 2094,
+     "uren": "09:00–16:40",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Bécoin",
+     "type": "stoeltjeslift",
+     "van": 1990,
+     "tot": 2341,
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Crêtes",
+     "type": "sleeplift",
+     "van": 2330,
+     "tot": 2405,
+     "uren": "09:05–15:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Dromadaire",
+     "type": "sleeplift",
+     "van": 2018,
+     "tot": 2100,
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Golf",
+     "type": "stoeltjeslift",
+     "van": 1990,
+     "tot": 2123,
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Plagne 1800",
+     "type": "stoeltjeslift",
+     "van": 1800,
+     "tot": 2003,
+     "uren": "09:00–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Praconduit",
+     "type": "sleeplift",
+     "van": 1823,
+     "tot": 1847,
+     "uren": "09:00–16:40",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Stade",
+     "type": "sleeplift",
+     "van": 2079,
+     "tot": 2120,
+     "uren": "09:00–16:40",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Télémétro",
+     "type": "kabelbaan",
+     "van": 1968,
+     "tot": 2100,
+     "uren": "08:00–01:00",
+     "open": true,
+     "opm": ""
+    }
+   ]
+  },
+  {
+   "naam": "Plagne Centre",
+   "liften": [
+    {
+     "naam": "Aollets",
+     "type": "sleeplift",
+     "van": 2074,
+     "tot": 2292,
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Bergerie",
+     "type": "stoeltjeslift",
+     "van": 1948,
+     "tot": 2184,
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Biquet",
+     "type": "sleeplift",
+     "van": 2045,
+     "tot": 2055,
+     "uren": "09:10–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Boulevard",
+     "type": "stoeltjeslift",
+     "van": 1946,
+     "tot": 2000,
+     "uren": "09:00–16:40",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Chevrette",
+     "type": "sleeplift",
+     "van": 2055,
+     "tot": 2110,
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Colorado",
+     "type": "stoeltjeslift",
+     "van": 1984,
+     "tot": 2292,
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Dou du Praz",
+     "type": "sleeplift",
+     "van": 2065,
+     "tot": 2139,
+     "uren": "09:05–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "France",
+     "type": "sleeplift",
+     "van": 1980,
+     "tot": 1995,
+     "uren": "09:00–16:40",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Funiplagne Grande Rochette",
+     "type": "funitel",
+     "van": 1990,
+     "tot": 2500,
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Indiens",
+     "type": "loopband",
+     "van": null,
+     "tot": null,
+     "uren": "09:00–16:40",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Lovatière",
+     "type": "stoeltjeslift",
+     "van": 2124,
+     "tot": 2480,
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Mélèzes",
+     "type": "stoeltjeslift",
+     "van": 1841,
+     "tot": 1952,
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Solu",
+     "type": "touwlift",
+     "van": 2050,
+     "tot": 2060,
+     "uren": "09:05–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Télébus",
+     "type": "gondel",
+     "van": 1960,
+     "tot": 2041,
+     "uren": "08:45–23:30",
+     "open": true,
+     "opm": ""
+    }
+   ]
+  },
+  {
+   "naam": "Champagny",
+   "liften": [
+    {
+     "naam": "Aiglon",
+     "type": "sleeplift",
+     "van": 1971,
+     "tot": 1990,
+     "uren": "09:05–16:40",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Borseliers",
+     "type": "stoeltjeslift",
+     "van": 1820,
+     "tot": 2104,
+     "uren": "09:05–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Borseliers III",
+     "type": "sleeplift",
+     "van": 1955,
+     "tot": 2100,
+     "uren": "09:05–16:35",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Champagny",
+     "type": "gondel",
+     "van": 1244,
+     "tot": 1959,
+     "uren": "09:00–16:10",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Eterlou",
+     "type": "sleeplift",
+     "van": 1980,
+     "tot": 2065,
+     "uren": "09:05–16:35",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Rossa",
+     "type": "stoeltjeslift",
+     "van": 2080,
+     "tot": 2395,
+     "uren": "09:10–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Verdons Sud",
+     "type": "stoeltjeslift",
+     "van": 1830,
+     "tot": 2480,
+     "uren": "09:10–16:25",
+     "open": true,
+     "opm": ""
+    }
+   ]
+  },
+  {
+   "naam": "Bellecôte",
+   "liften": [
+    {
+     "naam": "Ange",
+     "type": "loopband",
+     "van": 2317,
+     "tot": 2344,
+     "uren": "09:10–16:35",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Arpette",
+     "type": "stoeltjeslift",
+     "van": 1935,
+     "tot": 2346,
+     "uren": "09:00–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Belle Plagne",
+     "type": "gondel",
+     "van": 1925,
+     "tot": 2071,
+     "uren": "09:00–23:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Belle Plagne",
+     "type": "loopband",
+     "van": 2066,
+     "tot": 2086,
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Blanchets",
+     "type": "stoeltjeslift",
+     "van": 1934,
+     "tot": 2372,
+     "uren": "09:00–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Carella",
+     "type": "stoeltjeslift",
+     "van": 2294,
+     "tot": 2710,
+     "uren": "09:10–15:55",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Col de Forcle",
+     "type": "sleeplift",
+     "van": 2060,
+     "tot": 2288,
+     "uren": "09:05–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Colosses",
+     "type": "stoeltjeslift",
+     "van": 1936,
+     "tot": 2254,
+     "uren": "09:00–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Inversens",
+     "type": "stoeltjeslift",
+     "van": 2204,
+     "tot": 2716,
+     "uren": "09:30–15:55",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Ourson",
+     "type": "loopband",
+     "van": 1925,
+     "tot": 1940,
+     "uren": "09:00–16:45",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Plateau de Carella",
+     "type": "touwlift",
+     "van": 1929,
+     "tot": 1935,
+     "uren": "09:30–16:15",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Quillis",
+     "type": "stoeltjeslift",
+     "van": 2300,
+     "tot": 2366,
+     "uren": "09:10–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Roche de Mio 1",
+     "type": "gondel",
+     "van": 1938,
+     "tot": 2277,
+     "uren": "09:00–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Roche de Mio 2",
+     "type": "gondel",
+     "van": 2277,
+     "tot": 2719,
+     "uren": "09:10–15:50",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Tyrolien",
+     "type": "sleeplift",
+     "van": 2097,
+     "tot": 2140,
+     "uren": "09:30–16:40",
+     "open": true,
+     "opm": ""
+    }
+   ]
+  },
+  {
+   "naam": "Live 3000",
+   "liften": [
+    {
+     "naam": "Chalet de Bellecôte",
+     "type": "stoeltjeslift",
+     "van": 2278,
+     "tot": 2565,
+     "uren": "09:35–15:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Glaciers 1, terug naar Roche de Mio",
+     "type": "gondel",
+     "van": null,
+     "tot": null,
+     "uren": "09:45–15:30",
+     "open": false,
+     "opm": "Verwacht open rond 12 uur"
+    },
+    {
+     "naam": "Glaciers 1, naar Live 3000",
+     "type": "gondel",
+     "van": 2734,
+     "tot": 3080,
+     "uren": "09:35–15:15",
+     "open": false,
+     "opm": "Verwacht open rond 12 uur"
+    },
+    {
+     "naam": "Glaciers 2",
+     "type": "gondel",
+     "van": 2734,
+     "tot": 3080,
+     "uren": "09:40–15:20",
+     "open": false,
+     "opm": "Verwacht open rond 12 uur"
+    }
+   ]
+  },
+  {
+   "naam": "Montchavin – Les Coches",
+   "liften": [
+    {
+     "naam": "Bauches",
+     "type": "stoeltjeslift",
+     "van": 1791,
+     "tot": 2081,
+     "uren": "09:20–16:00",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Bijolin",
+     "type": "stoeltjeslift",
+     "van": 1818,
+     "tot": 2285,
+     "uren": "09:15–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Coches",
+     "type": "gondel",
+     "van": 1225,
+     "tot": 1442,
+     "uren": "08:30–17:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Crozats",
+     "type": "stoeltjeslift",
+     "van": 2066,
+     "tot": 2377,
+     "uren": "09:15–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Dos Rond",
+     "type": "stoeltjeslift",
+     "van": 2116,
+     "tot": 2341,
+     "uren": "09:15–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Ecureuils",
+     "type": "sleeplift",
+     "van": 1825,
+     "tot": 1891,
+     "uren": "09:10–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Lac Noir",
+     "type": "gondel",
+     "van": 1440,
+     "tot": 1886,
+     "uren": "09:05–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Montchavin",
+     "type": "stoeltjeslift",
+     "van": 1250,
+     "tot": 1709,
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Patinoire",
+     "type": "touwlift",
+     "van": 1937,
+     "tot": 1944,
+     "uren": "09:00–16:40",
+     "open": false,
+     "opm": "Te weinig sneeuw"
+    },
+    {
+     "naam": "Petit Sauget",
+     "type": "sleeplift",
+     "van": 1430,
+     "tot": 1515,
+     "uren": "09:00–16:35",
+     "open": false,
+     "opm": "Te weinig sneeuw"
+    },
+    {
+     "naam": "Petits Loups",
+     "type": "loopband",
+     "van": 1866,
+     "tot": 1880,
+     "uren": "09:10–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Pierres Blanches",
+     "type": "stoeltjeslift",
+     "van": 1660,
+     "tot": 2122,
+     "uren": "09:10–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Plan Bois",
+     "type": "stoeltjeslift",
+     "van": 1376,
+     "tot": 1881,
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Plan Leschaux",
+     "type": "sleeplift",
+     "van": 2100,
+     "tot": 2273,
+     "uren": "09:15–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Replat",
+     "type": "touwlift",
+     "van": 2289,
+     "tot": 2290,
+     "uren": "09:15–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Salla",
+     "type": "stoeltjeslift",
+     "van": 2196,
+     "tot": 2349,
+     "uren": "09:10–16:20",
+     "open": true,
+     "opm": "Pauze 13:00–14:00"
+    },
+    {
+     "naam": "Sucette de Montchavin",
+     "type": "touwlift",
+     "van": 1242,
+     "tot": 1248,
+     "uren": "09:00–16:35",
+     "open": false,
+     "opm": "Te weinig sneeuw"
+    },
+    {
+     "naam": "Télébuffette",
+     "type": "gondel",
+     "van": 1376,
+     "tot": 1439,
+     "uren": "08:30–17:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Vanoise Express Montchavin",
+     "type": "kabelbaan",
+     "van": 1548,
+     "tot": 1612,
+     "uren": "09:00–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Vanoise Express Peisey",
+     "type": "kabelbaan",
+     "van": null,
+     "tot": null,
+     "uren": "09:00–16:20",
+     "open": true,
+     "opm": ""
+    }
+   ]
+  }
+ ]
+}
