@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24T12:45:42+01:00",
+ "bijgewerkt": "2026-12-24T13:52:09+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -939,7 +939,7 @@
      "tot": null,
      "uren": "09:45–15:30",
      "open": false,
-     "opm": "Harde wind, verwacht open rond 13:30 uur"
+     "opm": "Harde wind, dicht voor vandaag"
     },
     {
      "naam": "Glaciers 1, naar Live 3000",
@@ -948,7 +948,7 @@
      "tot": 3080,
      "uren": "09:35–15:15",
      "open": false,
-     "opm": "Harde wind, verwacht open rond 13:30 uur"
+     "opm": "Harde wind, dicht voor vandaag"
     },
     {
      "naam": "Glaciers 2",
@@ -957,7 +957,7 @@
      "tot": 3080,
      "uren": "09:40–15:20",
      "open": false,
-     "opm": "Harde wind, verwacht open rond 13:30 uur"
+     "opm": "Harde wind, dicht voor vandaag"
     }
    ]
   },
@@ -1105,8 +1105,8 @@
      "van": 2196,
      "tot": 2349,
      "uren": "09:10–16:20",
-     "open": true,
-     "opm": "Pauze 13:00–14:00"
+     "open": false,
+     "opm": ""
     },
     {
      "naam": "Sucette de Montchavin",
