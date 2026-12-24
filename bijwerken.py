@@ -35,6 +35,7 @@ for k, l in L.items():
     l['open'] = k not in S['dicht']
     if l['open']: l['opm'] = l['opm'] if l['opm'].startswith('Pauze') else ''
     else: l['opm'] = str(S['dicht'][k])[:80]
+for k, u in S.get('uren', {}).items(): L[k]['uren'] = str(u)[:40]
 D['hoogte']['nu'] = [r for r in D['hoogte']['nu'] if not r['v'] and r['d'] < dag] + [dict(d=dag, **{k: S['sneeuw'][k] for k in ('berg', 'midden', 'dal')}, v=False)]
 D['lawine'] = S['lawine']; D['pistes'] = {k: S['pistes'][k] for k in ('groen', 'blauw', 'rood', 'zwart')}
 D['bijgewerkt'] = nu.isoformat(timespec='seconds')

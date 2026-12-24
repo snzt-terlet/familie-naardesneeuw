@@ -12,6 +12,6 @@ Sneeuw-app voor La Plagne.
 3. Ga naar **Settings > Pages**, kies **Deploy from a branch**, branch `main`, map `/ (root)`.
 4. De app staat daarna op `https://GEBRUIKERSNAAM.github.io/familie-naardesneeuw/`.
 
-Dagelijks bijwerken: zie de uitleg bovenin `bijwerken.py`.
+De taak in `.github/workflows/stand.yml` werkt `data.json` van december tot en met april overdag elk uur bij, met `ophalen.py` en `bijwerken.py`. Kloppen de aantallen niet, dan verandert er niets en stuurt GitHub een foutmelding. Na 60 dagen zonder activiteit zet GitHub zo'n taak uit; zet hem dan aan het begin van het seizoen weer aan onder **Actions**.
 
 Op de iPhone: open de link in Safari en kies **Deel > Zet op beginscherm**.
