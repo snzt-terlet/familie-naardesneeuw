@@ -89,7 +89,7 @@ fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}
  $('stand').textContent='La Plagne · sneeuwhoogte en liften van '+u.toLocaleString('nl-NL',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'})+(live?' · weer zojuist opgehaald':' · weer niet bijgewerkt');
  if(oud){$('lw').hidden=false;$('lw').textContent='Let op: deze liftstatus is van '+u.toLocaleDateString('nl-NL',{day:'numeric',month:'long'})+'. Bekijk de actuele status via de knop.'}
  if(!live&&oud){$('tb').textContent=mm(t.berg)+' op '+kort(t.d);$('tm').textContent=mm(t.midden)+' op '+kort(t.d)}
- $('kl').textContent=all.filter(l=>l.open).length+' / '+all.length;$('kv').textContent=Math.round(D.vers.filter(q=>q.v).reduce((a,q)=>a+q.cm,0))+' cm';$('ka').textContent=oud?'–':D.lawine+' / 5';if(oud){$('kl').nextSibling.textContent='liften open op '+kort(n.d);$('ka').nextSibling.textContent='lawinegevaar onbekend'};
+ $('kl').textContent=all.filter(l=>l.open).length+' / '+all.length;$('kv').textContent=Math.round(D.vers.filter(q=>q.v).reduce((a,q)=>a+q.cm,0))+' cm';$('ka').textContent=oud?'–':D.lawine==null?'–':D.lawine+' / 5';if(oud){$('kl').nextSibling.textContent='liften open op '+kort(n.d);$('ka').nextSibling.textContent='lawinegevaar onbekend'};
  $('kv').nextSibling.textContent='nieuwe sneeuw verwacht t/m '+kort(D.vers.at(-1).d);
  $('ps').innerHTML=[['groen','#1a9a4a'],['blauw','#2472d8'],['rood','#d8232a'],['zwart','var(--ink)']].map(([k,c])=>`<div style="border-color:${c}"><b>${+D.pistes[k][0]} / ${+D.pistes[k][1]}</b>${k}</div>`).join('');
  kaart();lijst();teken();const ro=new ResizeObserver(teken);ro.observe($('c1'))}).catch(()=>{$('stand').textContent='De gegevens konden niet worden geladen. Ververs de pagina.'});

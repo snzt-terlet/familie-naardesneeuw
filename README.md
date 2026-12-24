@@ -12,4 +12,6 @@ Sneeuw-app voor La Plagne.
 3. Ga naar **Settings > Pages**, kies **Deploy from a branch**, branch `main`, map `/ (root)`.
 4. De app staat daarna op `https://GEBRUIKERSNAAM.github.io/familie-naardesneeuw/`.
 
+Dagelijks bijwerken: zie de uitleg bovenin `bijwerken.py`.
+
 Op de iPhone: open de link in Safari en kies **Deel > Zet op beginscherm**.

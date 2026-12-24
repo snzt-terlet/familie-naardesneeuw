@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24T10:43:00+01:00",
+ "bijgewerkt": "2026-12-24T11:17:46+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -51,55 +51,6 @@
     "midden": 90,
     "dal": 15,
     "v": false
-   },
-   {
-    "d": "2026-12-25",
-    "berg": 162,
-    "midden": 90,
-    "dal": 15,
-    "v": true
-   },
-   {
-    "d": "2026-12-26",
-    "berg": 162,
-    "midden": 90,
-    "dal": 15,
-    "v": true
-   },
-   {
-    "d": "2026-12-27",
-    "berg": 169,
-    "midden": 97,
-    "dal": 18,
-    "v": true
-   },
-   {
-    "d": "2026-12-28",
-    "berg": 169,
-    "midden": 97,
-    "dal": 18,
-    "v": true
-   },
-   {
-    "d": "2026-12-29",
-    "berg": 169,
-    "midden": 97,
-    "dal": 18,
-    "v": true
-   },
-   {
-    "d": "2026-12-30",
-    "berg": 191,
-    "midden": 116,
-    "dal": 18,
-    "v": true
-   },
-   {
-    "d": "2026-12-31",
-    "berg": 204,
-    "midden": 129,
-    "dal": null,
-    "v": true
    }
   ],
   "vorig": [
@@ -883,8 +834,8 @@
      "van": 2294,
      "tot": 2710,
      "uren": "09:10–15:55",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Tijdelijk stilgelegd"
     },
     {
      "naam": "Col de Forcle",
@@ -988,7 +939,7 @@
      "tot": null,
      "uren": "09:45–15:30",
      "open": false,
-     "opm": "Verwacht open rond 12 uur"
+     "opm": "Harde wind, verwacht open rond 12 uur"
     },
     {
      "naam": "Glaciers 1, naar Live 3000",
@@ -997,7 +948,7 @@
      "tot": 3080,
      "uren": "09:35–15:15",
      "open": false,
-     "opm": "Verwacht open rond 12 uur"
+     "opm": "Harde wind, verwacht open rond 12 uur"
     },
     {
      "naam": "Glaciers 2",
@@ -1006,7 +957,7 @@
      "tot": 3080,
      "uren": "09:40–15:20",
      "open": false,
-     "opm": "Verwacht open rond 12 uur"
+     "opm": "Harde wind, verwacht open rond 12 uur"
     }
    ]
   },
