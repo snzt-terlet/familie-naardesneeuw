@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-25T08:00:15+01:00",
+ "bijgewerkt": "2026-12-25T09:06:31+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -55,7 +55,7 @@
    {
     "d": "2026-12-25",
     "berg": 162,
-    "midden": 90,
+    "midden": 86,
     "dal": 15,
     "v": false
    }
@@ -408,19 +408,19 @@
  ],
  "pistes": {
   "groen": [
-   0,
+   8,
    9
   ],
   "blauw": [
-   0,
+   60,
    78
   ],
   "rood": [
-   0,
+   12,
    33
   ],
   "zwart": [
-   0,
+   3,
    19
   ]
  },
@@ -434,7 +434,7 @@
      "van": 1800,
      "tot": 1986,
      "uren": "09:05–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -443,7 +443,7 @@
      "van": 1795,
      "tot": 2126,
      "uren": "09:00–16:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -452,7 +452,7 @@
      "van": 1539,
      "tot": 1612,
      "uren": "09:00–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -470,7 +470,7 @@
      "van": 1940,
      "tot": 1969,
      "uren": "09:05–16:15",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -497,7 +497,7 @@
      "van": 1522,
      "tot": 2121,
      "uren": "09:00–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     }
    ]
@@ -511,7 +511,7 @@
      "van": 2060,
      "tot": 2094,
      "uren": "09:00–16:40",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -520,7 +520,7 @@
      "van": 1990,
      "tot": 2341,
      "uren": "09:00–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -529,7 +529,7 @@
      "van": 2330,
      "tot": 2405,
      "uren": "09:05–15:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -538,7 +538,7 @@
      "van": 2018,
      "tot": 2100,
      "uren": "09:00–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -547,7 +547,7 @@
      "van": 1990,
      "tot": 2123,
      "uren": "09:00–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -556,7 +556,7 @@
      "van": 1800,
      "tot": 2003,
      "uren": "09:00–16:20",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -565,7 +565,7 @@
      "van": 1823,
      "tot": 1847,
      "uren": "09:00–16:40",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -574,7 +574,7 @@
      "van": 2079,
      "tot": 2120,
      "uren": "09:00–16:40",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -597,7 +597,7 @@
      "van": 2074,
      "tot": 2292,
      "uren": "09:00–16:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -606,7 +606,7 @@
      "van": 1948,
      "tot": 2184,
      "uren": "09:00–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -624,7 +624,7 @@
      "van": 1946,
      "tot": 2000,
      "uren": "09:00–16:40",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -633,7 +633,7 @@
      "van": 2055,
      "tot": 2110,
      "uren": "09:00–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -642,7 +642,7 @@
      "van": 1984,
      "tot": 2292,
      "uren": "09:00–16:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -651,7 +651,7 @@
      "van": 2065,
      "tot": 2139,
      "uren": "09:05–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -660,7 +660,7 @@
      "van": 1980,
      "tot": 1995,
      "uren": "09:00–16:40",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -669,7 +669,7 @@
      "van": 1990,
      "tot": 2500,
      "uren": "09:00–16:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -678,7 +678,7 @@
      "van": null,
      "tot": null,
      "uren": "09:00–16:40",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -687,7 +687,7 @@
      "van": 2124,
      "tot": 2480,
      "uren": "09:00–16:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -696,7 +696,7 @@
      "van": 1841,
      "tot": 1952,
      "uren": "09:00–16:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -705,7 +705,7 @@
      "van": 2050,
      "tot": 2060,
      "uren": "09:05–16:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -714,7 +714,7 @@
      "van": 1960,
      "tot": 2041,
      "uren": "08:45–23:30",
-     "open": false,
+     "open": true,
      "opm": ""
     }
    ]
@@ -728,7 +728,7 @@
      "van": 1971,
      "tot": 1990,
      "uren": "09:05–16:40",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -737,7 +737,7 @@
      "van": 1820,
      "tot": 2104,
      "uren": "09:05–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -746,7 +746,7 @@
      "van": 1955,
      "tot": 2100,
      "uren": "09:05–16:35",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -755,7 +755,7 @@
      "van": 1244,
      "tot": 1959,
      "uren": "09:00–16:10",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -764,7 +764,7 @@
      "van": 1980,
      "tot": 2065,
      "uren": "09:05–16:35",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -805,7 +805,7 @@
      "van": 1935,
      "tot": 2346,
      "uren": "09:00–16:20",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -814,7 +814,7 @@
      "van": 1925,
      "tot": 2071,
      "uren": "09:00–23:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -823,7 +823,7 @@
      "van": 2066,
      "tot": 2086,
      "uren": "09:00–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -832,7 +832,7 @@
      "van": 1934,
      "tot": 2372,
      "uren": "09:00–16:20",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -850,7 +850,7 @@
      "van": 2060,
      "tot": 2288,
      "uren": "09:05–16:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -859,7 +859,7 @@
      "van": 1936,
      "tot": 2254,
      "uren": "09:00–16:20",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -877,7 +877,7 @@
      "van": 1925,
      "tot": 1940,
      "uren": "09:00–16:45",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -904,7 +904,7 @@
      "van": 1938,
      "tot": 2277,
      "uren": "09:00–16:20",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -946,7 +946,7 @@
      "tot": null,
      "uren": "09:45–15:30",
      "open": false,
-     "opm": "Harde wind, dicht voor vandaag"
+     "opm": ""
     },
     {
      "naam": "Glaciers 1, naar Live 3000",
@@ -955,7 +955,7 @@
      "tot": 3080,
      "uren": "09:35–15:15",
      "open": false,
-     "opm": "Harde wind, dicht voor vandaag"
+     "opm": ""
     },
     {
      "naam": "Glaciers 2",
@@ -964,7 +964,7 @@
      "tot": 3080,
      "uren": "09:40–15:20",
      "open": false,
-     "opm": "Harde wind, dicht voor vandaag"
+     "opm": ""
     }
    ]
   },
@@ -995,7 +995,7 @@
      "van": 1225,
      "tot": 1442,
      "uren": "08:30–17:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -1031,7 +1031,7 @@
      "van": 1440,
      "tot": 1886,
      "uren": "09:05–16:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -1040,7 +1040,7 @@
      "van": 1250,
      "tot": 1709,
      "uren": "09:00–16:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -1085,7 +1085,7 @@
      "van": 1376,
      "tot": 1881,
      "uren": "09:00–16:25",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -1130,7 +1130,7 @@
      "van": 1376,
      "tot": 1439,
      "uren": "08:30–17:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -1139,7 +1139,7 @@
      "van": 1548,
      "tot": 1612,
      "uren": "09:00–16:20",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -1148,7 +1148,7 @@
      "van": null,
      "tot": null,
      "uren": "09:00–16:20",
-     "open": false,
+     "open": true,
      "opm": ""
     }
    ]
