@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-25T10:47:00+01:00",
+ "bijgewerkt": "2026-12-25T11:43:50+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -416,7 +416,7 @@
    78
   ],
   "rood": [
-   21,
+   20,
    33
   ],
   "zwart": [
@@ -443,8 +443,8 @@
      "van": 1795,
      "tot": 2126,
      "uren": "09:00–16:25",
-     "open": false,
-     "opm": "Tijdelijk stilgelegd"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Gentil",
@@ -945,8 +945,8 @@
      "van": null,
      "tot": null,
      "uren": "09:45–15:30",
-     "open": false,
-     "opm": "Verwacht open rond 11 uur"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Glaciers 1, naar Live 3000",
@@ -954,8 +954,8 @@
      "van": 2734,
      "tot": 3080,
      "uren": "09:35–15:15",
-     "open": false,
-     "opm": "Verwacht open rond 11 uur"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Glaciers 2",
@@ -963,8 +963,8 @@
      "van": 2734,
      "tot": 3080,
      "uren": "09:40–15:20",
-     "open": false,
-     "opm": "Verwacht open rond 11 uur"
+     "open": true,
+     "opm": ""
     }
    ]
   },
