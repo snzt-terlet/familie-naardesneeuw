@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-26T16:32:53+01:00",
+ "bijgewerkt": "2026-12-26T17:35:40+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -415,19 +415,19 @@
  ],
  "pistes": {
   "groen": [
-   3,
+   0,
    9
   ],
   "blauw": [
-   16,
+   0,
    78
   ],
   "rood": [
-   2,
+   0,
    33
   ],
   "zwart": [
-   1,
+   0,
    19
   ]
  },
@@ -518,7 +518,7 @@
      "van": 2060,
      "tot": 2094,
      "uren": "09:00–16:40",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -572,7 +572,7 @@
      "van": 1823,
      "tot": 1847,
      "uren": "09:00–16:40",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -581,7 +581,7 @@
      "van": 2079,
      "tot": 2120,
      "uren": "09:00–16:40",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -631,7 +631,7 @@
      "van": 1946,
      "tot": 2000,
      "uren": "09:00–16:40",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -667,7 +667,7 @@
      "van": 1980,
      "tot": 1995,
      "uren": "09:00–16:40",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -685,7 +685,7 @@
      "van": null,
      "tot": null,
      "uren": "09:00–16:40",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -735,7 +735,7 @@
      "van": 1971,
      "tot": 1990,
      "uren": "09:05–16:40",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -753,7 +753,7 @@
      "van": 1955,
      "tot": 2100,
      "uren": "09:05–16:35",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -771,7 +771,7 @@
      "van": 1980,
      "tot": 2065,
      "uren": "09:05–16:35",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -803,7 +803,7 @@
      "van": 2317,
      "tot": 2344,
      "uren": "09:10–16:35",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -884,7 +884,7 @@
      "van": 1925,
      "tot": 1940,
      "uren": "09:00–16:45",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -929,7 +929,7 @@
      "van": 2097,
      "tot": 2140,
      "uren": "09:30–16:40",
-     "open": true,
+     "open": false,
      "opm": ""
     }
    ]
@@ -1002,7 +1002,7 @@
      "van": 1225,
      "tot": 1442,
      "uren": "08:30–17:30",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -1137,7 +1137,7 @@
      "van": 1376,
      "tot": 1439,
      "uren": "08:30–17:30",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
