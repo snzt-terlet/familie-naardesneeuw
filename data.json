@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-26T14:42:49+01:00",
+ "bijgewerkt": "2026-12-26T15:32:15+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -419,15 +419,15 @@
    9
   ],
   "blauw": [
-   76,
+   75,
    78
   ],
   "rood": [
-   21,
+   17,
    33
   ],
   "zwart": [
-   9,
+   8,
    19
   ]
  },
@@ -536,7 +536,7 @@
      "van": 2330,
      "tot": 2405,
      "uren": "09:05–15:25",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -943,7 +943,7 @@
      "van": 2278,
      "tot": 2565,
      "uren": "09:35–15:30",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -952,7 +952,7 @@
      "van": null,
      "tot": null,
      "uren": "09:45–15:30",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -961,7 +961,7 @@
      "van": 2734,
      "tot": 3080,
      "uren": "09:35–15:15",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -970,7 +970,7 @@
      "van": 2734,
      "tot": 3080,
      "uren": "09:40–15:20",
-     "open": true,
+     "open": false,
      "opm": ""
     }
    ]
