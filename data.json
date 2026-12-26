@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-26T09:42:21+01:00",
+ "bijgewerkt": "2026-12-26T10:36:17+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -419,11 +419,11 @@
    9
   ],
   "blauw": [
-   75,
+   76,
    78
   ],
   "rood": [
-   19,
+   21,
    33
   ],
   "zwart": [
@@ -952,7 +952,7 @@
      "van": null,
      "tot": null,
      "uren": "09:45–15:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
