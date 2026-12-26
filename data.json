@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-26T13:45:04+01:00",
+ "bijgewerkt": "2026-12-26T14:42:49+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -1101,8 +1101,8 @@
      "van": 2100,
      "tot": 2273,
      "uren": "09:15–16:20",
-     "open": false,
-     "opm": "Tijdelijk stilgelegd"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Replat",
@@ -1119,7 +1119,7 @@
      "van": 2196,
      "tot": 2349,
      "uren": "09:10–16:20",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
