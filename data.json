@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T09:43:08+01:00",
+ "bijgewerkt": "2026-12-27T10:37:28+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -426,11 +426,11 @@
    9
   ],
   "blauw": [
-   75,
+   76,
    78
   ],
   "rood": [
-   19,
+   21,
    33
   ],
   "zwart": [
@@ -475,8 +475,8 @@
      "van": 1356,
      "tot": 1615,
      "uren": "09:00–16:30",
-     "open": false,
-     "opm": "Te weinig sneeuw"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Grenouilles",
@@ -959,7 +959,7 @@
      "van": null,
      "tot": null,
      "uren": "09:45–15:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -1027,8 +1027,8 @@
      "van": 2116,
      "tot": 2341,
      "uren": "09:15–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Technische storing of onderhoud"
     },
     {
      "naam": "Ecureuils",
