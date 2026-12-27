@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T07:51:18+01:00",
+ "bijgewerkt": "2026-12-27T08:52:20+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -597,7 +597,7 @@
      "van": 1968,
      "tot": 2100,
      "uren": "08:00–01:00",
-     "open": false,
+     "open": true,
      "opm": ""
     }
    ]
@@ -728,7 +728,7 @@
      "van": 1960,
      "tot": 2041,
      "uren": "08:45–23:30",
-     "open": false,
+     "open": true,
      "opm": ""
     }
    ]
@@ -1009,7 +1009,7 @@
      "van": 1225,
      "tot": 1442,
      "uren": "08:30–17:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
@@ -1144,7 +1144,7 @@
      "van": 1376,
      "tot": 1439,
      "uren": "08:30–17:30",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
