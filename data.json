@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T14:45:12+01:00",
+ "bijgewerkt": "2026-12-27T15:33:27+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -430,11 +430,11 @@
    78
   ],
   "rood": [
-   21,
+   17,
    33
   ],
   "zwart": [
-   9,
+   7,
    19
   ]
  },
@@ -475,8 +475,8 @@
      "van": 1356,
      "tot": 1615,
      "uren": "09:00–16:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Te weinig sneeuw"
     },
     {
      "naam": "Grenouilles",
@@ -543,7 +543,7 @@
      "van": 2330,
      "tot": 2405,
      "uren": "09:05–15:25",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -665,8 +665,8 @@
      "van": 2065,
      "tot": 2139,
      "uren": "09:05–16:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Technische storing of onderhoud"
     },
     {
      "naam": "France",
@@ -950,7 +950,7 @@
      "van": 2278,
      "tot": 2565,
      "uren": "09:35–15:30",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -959,7 +959,7 @@
      "van": null,
      "tot": null,
      "uren": "09:45–15:30",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -968,7 +968,7 @@
      "van": 2734,
      "tot": 3080,
      "uren": "09:35–15:15",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -977,7 +977,7 @@
      "van": 2734,
      "tot": 3080,
      "uren": "09:40–15:20",
-     "open": true,
+     "open": false,
      "opm": ""
     }
    ]
