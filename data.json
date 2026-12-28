@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-28T09:59:10+01:00",
+ "bijgewerkt": "2026-12-28T10:57:19+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -433,15 +433,15 @@
    9
   ],
   "blauw": [
-   74,
+   76,
    78
   ],
   "rood": [
-   17,
+   21,
    33
   ],
   "zwart": [
-   7,
+   6,
    19
   ]
  },
@@ -541,8 +541,8 @@
      "van": 1990,
      "tot": 2341,
      "uren": "09:00–16:30",
-     "open": false,
-     "opm": "Verwacht open rond 10:00 uur"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Crêtes",
@@ -717,8 +717,8 @@
      "van": 1841,
      "tot": 1952,
      "uren": "09:00–16:25",
-     "open": false,
-     "opm": "Verwacht open rond 10:15 uur"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Solu",
