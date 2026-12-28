@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-28T10:57:19+01:00",
+ "bijgewerkt": "2026-12-28T11:52:37+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -441,7 +441,7 @@
    33
   ],
   "zwart": [
-   6,
+   8,
    19
   ]
  },
@@ -690,8 +690,8 @@
      "van": 1990,
      "tot": 2500,
      "uren": "09:00–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Technische storing of onderhoud"
     },
     {
      "naam": "Indiens",
