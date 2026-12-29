@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-29T10:51:11+01:00",
+ "bijgewerkt": "2026-12-29T11:50:48+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -652,8 +652,8 @@
      "van": 1946,
      "tot": 2000,
      "uren": "09:00–16:40",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Technische storing of onderhoud"
     },
     {
      "naam": "Chevrette",
@@ -661,8 +661,8 @@
      "van": 2055,
      "tot": 2110,
      "uren": "09:00–16:30",
-     "open": false,
-     "opm": "Technische storing of onderhoud"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Colorado",
@@ -1113,8 +1113,8 @@
      "van": 1376,
      "tot": 1881,
      "uren": "09:00–16:25",
-     "open": false,
-     "opm": "Technische storing of onderhoud"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Plan Leschaux",
