@@ -18,4 +18,4 @@ Op de iPhone: open de link in Safari en kies **Deel > Zet op beginscherm**.
 
 ## Route naar huis
 
-`route.html` zoekt de snelste route over open pistes en liften. `netwerk.json` is het netwerk van pistes en liften, gemaakt met `netwerk_bouwen.py` uit OpenStreetMap (© OpenStreetMap-bijdragers, ODbL), de lijst van La Plagne en Terrain Tiles (Mapzen/AWS) voor de hoogte. De plek van je huisje wordt alleen in je eigen browser bewaard. De kaart gebruikt Leaflet (map `leaflet`).
+`route.html` zoekt de snelste route over open pistes en liften van heel Paradiski. De status van Les Arcs komt uit `data.json` van de app Tiaraski 2027. `netwerk.json` is het netwerk van pistes en liften, gemaakt met `netwerk_bouwen.py` uit OpenStreetMap (© OpenStreetMap-bijdragers, ODbL), de lijsten van La Plagne en Les Arcs en Terrain Tiles (Mapzen/AWS) voor de hoogte. De plek van je huisje wordt alleen in je eigen browser bewaard. De kaart gebruikt Leaflet (map `leaflet`).
