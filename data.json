@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-29T12:44:58+01:00",
+ "bijgewerkt": "2026-12-29T13:53:24+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -652,8 +652,8 @@
      "van": 1946,
      "tot": 2000,
      "uren": "09:00–16:40",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Technische storing of onderhoud"
     },
     {
      "naam": "Chevrette",
@@ -982,8 +982,8 @@
      "van": 2734,
      "tot": 3080,
      "uren": "09:35–15:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Technische storing of onderhoud"
     },
     {
      "naam": "Glaciers 2",
@@ -1140,7 +1140,7 @@
      "van": 2196,
      "tot": 2349,
      "uren": "09:10–16:20",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
