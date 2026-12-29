@@ -1,0 +1,4428 @@
+{
+  "snow": [
+    {
+      "id": "512",
+      "avalanche": "MODERATE",
+      "snowQuality": "PACKED_POWDER",
+      "snowTotal": 81
+    },
+    {
+      "id": "513",
+      "avalanche": "MODERATE",
+      "snowQuality": "HARD_PACKED",
+      "snowTotal": 15
+    },
+    {
+      "id": "514",
+      "avalanche": "MODERATE",
+      "snowQuality": "PACKED_POWDER",
+      "snowTotal": 127
+    }
+  ],
+  "weather": [
+    {
+      "id": "512",
+      "name": "Station",
+      "altitude": 2000,
+      "date": "2026-12-29",
+      "amSky": "SUNNY",
+      "amTemp": -1,
+      "amWindSpeed": 4,
+      "amWindDir": "NORTH",
+      "amUv": 1,
+      "pmSky": "SUNNY",
+      "pmTemp": 3,
+      "pmWindSpeed": 4,
+      "pmWindDir": "NORTH",
+      "pmUv": 1
+    },
+    {
+      "id": "513",
+      "name": "Village",
+      "altitude": 1250,
+      "date": "2026-12-29",
+      "amSky": "SUNNY",
+      "amTemp": 0,
+      "amWindSpeed": 4,
+      "amWindDir": "NORTH",
+      "amUv": 1,
+      "pmSky": "SUNNY",
+      "pmTemp": 2,
+      "pmWindSpeed": 4,
+      "pmWindDir": "NORTH",
+      "pmUv": 1
+    },
+    {
+      "id": "514",
+      "name": "LIVE 3000",
+      "altitude": 3000,
+      "date": "2026-12-29",
+      "amSky": "SUNNY",
+      "amTemp": -2,
+      "amWindSpeed": 9,
+      "amWindDir": "WEST",
+      "amUv": 1,
+      "pmSky": "SUNNY",
+      "pmTemp": -1,
+      "pmWindSpeed": 9,
+      "pmWindDir": "WEST",
+      "pmUv": 1
+    }
+  ],
+  "poi": [
+    {
+      "id": "502",
+      "lifts": [
+        {
+          "id": "3659",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:10"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3658",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3661",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3662",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3656",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3657",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:35"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3660",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:35"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        }
+      ],
+      "trails": [
+        {
+          "id": "3638",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12112",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3641",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3642",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3643",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3644",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3648",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3649",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3651",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3653",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3654",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3655",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3639",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3645",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3646",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3650",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 15:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMEE",
+            "en_US": "CLOSED FOR THE DAY"
+          }
+        },
+        {
+          "id": "11041",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMEE ",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3652",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3640",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3647",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "11094",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:30 - 16:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12077",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "RÉSERVÉ COMPÉTITON - ACCÈS INTERDIT",
+            "en_US": "COMPETITION - ACCESS FORBIDDEN"
+          }
+        }
+      ]
+    },
+    {
+      "id": "509",
+      "lifts": [],
+      "trails": [
+        {
+          "id": "3773",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "3767",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "3766",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 22/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/22/26"
+          }
+        },
+        {
+          "id": "11932",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3765",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "CHAUSSURES DE MONTAGNE OU RAQUETTES CONSEILLÉES",
+            "en_US": "HIKING BOOTS OR SNOWSHOES RECOMMENDED"
+          }
+        },
+        {
+          "id": "12084",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "CHAUSSURES DE MONTAGNE OU RAQUETTES CONSEILLÉES",
+            "en_US": "HIKING BOOTS OR SNOWSHOES RECOMMENDED"
+          }
+        },
+        {
+          "id": "12085",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "CHAUSSURES DE MONTAGNE OU RAQUETTES CONSEILLÉES",
+            "en_US": "HIKING BOOTS OR SNOWSHOES RECOMMENDED"
+          }
+        },
+        {
+          "id": "11921",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "CHAUSSURES DE MONTAGNE OU RAQUETTES CONSEILLÉES",
+            "en_US": "HIKING BOOTS OR SNOWSHOES RECOMMENDED"
+          }
+        },
+        {
+          "id": "3768",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "CHAUSSURES DE MONTAGNE OU RAQUETTES CONSEILLÉES",
+            "en_US": "HIKING BOOTS OR SNOWSHOES RECOMMENDED"
+          }
+        },
+        {
+          "id": "3769",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "CHAUSSURES DE MONTAGNE OU RAQUETTES CONSEILLÉES",
+            "en_US": "HIKING BOOTS OR SNOWSHOES RECOMMENDED"
+          }
+        },
+        {
+          "id": "3770",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "CHAUSSURES DE MONTAGNE OU RAQUETTES CONSEILLÉES",
+            "en_US": "HIKING BOOTS OR SNOWSHOES RECOMMENDED"
+          }
+        },
+        {
+          "id": "3771",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "CHAUSSURES DE MONTAGNE OU RAQUETTES CONSEILLÉES",
+            "en_US": "HIKING BOOTS OR SNOWSHOES RECOMMENDED"
+          }
+        },
+        {
+          "id": "3772",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "CHAUSSURES DE MONTAGNE OU RAQUETTES CONSEILLÉES",
+            "en_US": "HIKING BOOTS OR SNOWSHOES RECOMMENDED"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2798",
+      "lifts": [],
+      "trails": [
+        {
+          "id": "9479",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "9480",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE PARTIELLEMENT OUVERTE",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "9474",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "9478",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE PARTIELLEMENT OUVERTE",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "9476",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "9477",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE PARTIELLEMENT OUVERTE",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "9475",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "9482",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "9481",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "9484",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "9486",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "9483",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "9485",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        }
+      ]
+    },
+    {
+      "id": "510",
+      "lifts": [],
+      "trails": [
+        {
+          "id": "3780",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "3774",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 23/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/23/26"
+          }
+        },
+        {
+          "id": "3775",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": false,
+          "groomingStatus": "UNDEF",
+          "openings": [],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3776",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": false,
+          "groomingStatus": "UNDEF",
+          "openings": [],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3777",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "GROOMED",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 29/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/29/2026"
+          }
+        },
+        {
+          "id": "12086",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12087",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12088",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12089",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12090",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12091",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3779",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "3778",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "9363",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "9364",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "511",
+      "lifts": [],
+      "trails": [
+        {
+          "id": "3782",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 28/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE 12/28/26"
+          }
+        },
+        {
+          "id": "3781",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE DAMÉE TRACÉE LE 22/12/2026",
+            "en_US": "GROOMED SKI TRAIL ON THE1 2/22/26"
+          }
+        },
+        {
+          "id": "3783",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12092",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "59872",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "12093",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "12095",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "12096",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "12097",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "12098",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "12094",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "3784",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "3785",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "508",
+      "lifts": [],
+      "trails": [
+        {
+          "id": "3758",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3759",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3760",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3761",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3762",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3763",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3764",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        }
+      ]
+    },
+    {
+      "id": "501",
+      "lifts": [
+        {
+          "id": "12864",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:45 - 15:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12837",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:35 - 15:15"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12865",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:40 - 15:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3635",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:35 - 15:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        }
+      ],
+      "trails": [
+        {
+          "id": "3631",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "10:00 - 15:10"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3628",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "10:10 - 15:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3632",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "10:00 - 15:10"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3626",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "10:10 - 15:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3629",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "10:00 - 15:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3633",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "10:10 - 15:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "12835",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "10:10 - 15:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12836",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:50 - 14:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "503",
+      "lifts": [
+        {
+          "id": "3706",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "10221",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3690",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "08:30 - 17:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3694",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3705",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "08:30 - 17:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3689",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:15 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3691",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:15 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3695",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3699",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3700",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3688",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:20 - 16:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3692",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:15 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3703",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 13:00",
+            "14:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "FERMÉ DE 13H00 À 14H00",
+            "en_US": "CLOSED FROM 1:00 P.M. TO 2:00 P.M."
+          }
+        },
+        {
+          "id": "3693",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3697",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:35"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "MANQUE DE NEIGE ",
+            "en_US": "EARLY SEASON CONDITIONS"
+          }
+        },
+        {
+          "id": "3701",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:15 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3698",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3696",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "MANQUE DE NEIGE ",
+            "en_US": "EARLY SEASON CONDITIONS"
+          }
+        },
+        {
+          "id": "3702",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:15 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3704",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:35"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "MANQUE DE NEIGE ",
+            "en_US": "EARLY SEASON CONDITIONS"
+          }
+        }
+      ],
+      "trails": [
+        {
+          "id": "3663",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3664",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 15:50"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3665",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3666",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:20 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12074",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3675",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "ATTENTION BAS DE PISTE FERMÉE DE LA BALISE 8 À 1",
+            "en_US": "WARNING: THE BOTTOM OF THE SLOPE IS CLOSED FROM MARKER 8 TO 1"
+          }
+        },
+        {
+          "id": "3677",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3678",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3680",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:15 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3681",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3682",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3683",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 17:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3684",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:20 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3685",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:15 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3687",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:20 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3667",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3670",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:15 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3671",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3674",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:20 - 15:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3676",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3668",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:30 - 15:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3672",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:15 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3673",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:30 - 15:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3679",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:15 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11042",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:30 - 16:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12081",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:30 - 16:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3686",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "RÉSERVÉ COMPÉTITON - ACCÈS INTERDIT",
+            "en_US": "COMPETITION - ACCESS FORBIDDEN"
+          }
+        },
+        {
+          "id": "71744",
+          "openingStatus": "OUT_OF_PERIOD",
+          "openingStatusCompl": "OUT_OF_PERIOD",
+          "operating": false,
+          "openings": [],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "3796",
+      "lifts": [
+        {
+          "id": "11215",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "00:00 - 01:00",
+            "08:00 - 23:59"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11206",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11210",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11211",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11205",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11207",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 15:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11208",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "FERMÉ ENTRE 11H55 ET 14H00",
+            "en_US": "CLOSE BETWEEN 11.55 AM AND 2.00 PM"
+          }
+        },
+        {
+          "id": "11212",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11214",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        }
+      ],
+      "trails": [
+        {
+          "id": "11186",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11201",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11184",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12079",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:15"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11190",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11192",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11194",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11195",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11198",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11200",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11202",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11204",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11182",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "11187",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "12108",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 15:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11193",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "11197",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11196",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "11203",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11183",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 15:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11185",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "12107",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 15:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12109",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 15:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "11580",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12110",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 15:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "11680",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:45 - 16:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "71746",
+          "openingStatus": "OUT_OF_PERIOD",
+          "openingStatusCompl": "OUT_OF_PERIOD",
+          "operating": false,
+          "groomingStatus": "UNDEF",
+          "openings": [],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12068",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:35"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "RÉSERVÉ COMPÉTITON - ACCÈS INTERDIT",
+            "en_US": "COMPETITION - ACCESS FORBIDDEN"
+          }
+        }
+      ]
+    },
+    {
+      "id": "500",
+      "lifts": [
+        {
+          "id": "3614",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 23:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "72059",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "72060",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 15:50"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3613",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3616",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3617",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 15:55"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3619",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3620",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:30 - 15:55"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3623",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3618",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3625",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:30 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3612",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:35"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3615",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3621",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3622",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:30 - 16:15"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        }
+      ],
+      "trails": [
+        {
+          "id": "12189",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3605",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3592",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "3593",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3594",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3595",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3596",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3597",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3599",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3600",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3601",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3604",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3606",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3607",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3608",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3610",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3611",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:10 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12111",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:10 - 15:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3602",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:15 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3609",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:10 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3603",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:15"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "72057",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:15"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "11181",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:30 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12070",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "RÉSERVÉ COMPÉTITON - ACCÈS INTERDIT",
+            "en_US": "COMPETITION - ACCESS FORBIDDEN"
+          }
+        }
+      ]
+    },
+    {
+      "id": "498",
+      "lifts": [
+        {
+          "id": "11140",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11142",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "08:45 - 23:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11133",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11137",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11143",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11135",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "FERMÉ POUR LA FIN DE JOURNÉE",
+            "en_US": "CLOSED FOR THE END OF THE DAY"
+          }
+        },
+        {
+          "id": "11141",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11132",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11134",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11136",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11138",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11139",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11144",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11153",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        }
+      ],
+      "trails": [
+        {
+          "id": "11110",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:10 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "FERMÉ ENTRE 12H30 ET 13H30",
+            "en_US": "CLOSE BETWEEN 12.30 PM AND 1.00 PM"
+          }
+        },
+        {
+          "id": "11107",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "11112",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "11114",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "11115",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11117",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11118",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:35"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11119",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11121",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "11122",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11123",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "12080",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11124",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11125",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11126",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11128",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:35"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11129",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:35"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11130",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:35"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11131",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:10"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11108",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:20"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11116",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11120",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:10 - 16:05"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11414",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11096",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11151",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11231",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "10:30 - 16:15"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "71748",
+          "openingStatus": "OUT_OF_PERIOD",
+          "openingStatusCompl": "OUT_OF_PERIOD",
+          "operating": false,
+          "groomingStatus": "UNDEF",
+          "openings": [],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "71747",
+          "openingStatus": "OUT_OF_PERIOD",
+          "openingStatusCompl": "OUT_OF_PERIOD",
+          "operating": false,
+          "groomingStatus": "UNDEF",
+          "openings": [],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "71745",
+          "openingStatus": "OUT_OF_PERIOD",
+          "openingStatusCompl": "OUT_OF_PERIOD",
+          "operating": false,
+          "groomingStatus": "UNDEF",
+          "openings": [],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "504",
+      "lifts": [
+        {
+          "id": "3728",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "en_US": "",
+            "fr_FR": ""
+          }
+        },
+        {
+          "id": "11209",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:25"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "11213",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3724",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3725",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3726",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "MANQUE DE NEIGE",
+            "en_US": "EARLY SEASON CONDITIONS"
+          }
+        },
+        {
+          "id": "3727",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:15"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3729",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:40"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "FAIBLE ENNEIGEMENT",
+            "en_US": "THIN SNOW LAYER"
+          }
+        }
+      ],
+      "trails": [
+        {
+          "id": "3710",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE PARTIELLEMENT OUVERTE",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "3719",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3707",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3712",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE PARTIELLEMENT OUVERTE",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "71375",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE PARTIELLEMENT OUVERTE",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "3714",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE PARTIELLEMENT OUVERTE",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "12076",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "OUVERT JUSQU'AU DOU DE LA RAMAZ",
+            "en_US": "OPEN UNTIL  DOU DE LA RAMAZ"
+          }
+        },
+        {
+          "id": "3716",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE PARTIELLEMENT OUVERTE",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "3718",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3720",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE PARTIELLEMENT OUVERTE",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "3721",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3708",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "EN PARTIE HAUTE UNIQUEMENT",
+            "en_US": "IN THE UPPER PART ONLY"
+          }
+        },
+        {
+          "id": "3709",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "FAIBLE ENNEIGEMENT",
+            "en_US": "THIN SNOW LAYER"
+          }
+        },
+        {
+          "id": "3711",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE PARTIELLEMENT OUVERTE",
+            "en_US": "SLOPE PARTICIALLY OPEN"
+          }
+        },
+        {
+          "id": "12082",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:00 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "FAIBLE ENNEIGEMENT",
+            "en_US": "THIN SNOW LAYER"
+          }
+        },
+        {
+          "id": "3713",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "groomingStatus": "UNDEF",
+          "openings": [
+            "09:05 - 16:00"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3715",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:45"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3717",
+          "openingStatus": "OPEN",
+          "openingStatusCompl": "OPEN",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "",
+            "en_US": ""
+          }
+        },
+        {
+          "id": "3722",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "PISTE FERMÉE",
+            "en_US": "CLOSED"
+          }
+        },
+        {
+          "id": "3723",
+          "openingStatus": "CLOSED",
+          "openingStatusCompl": "CLOSED",
+          "operating": true,
+          "openings": [
+            "09:05 - 16:30"
+          ],
+          "msgType": "UNDEF",
+          "message": {
+            "fr_FR": "MANQUE DE NEIGE",
+            "en_US": "EARLY SEASON CONDITIONS"
+          }
+        }
+      ]
+    }
+  ]
+}
