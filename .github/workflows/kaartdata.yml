@@ -14,7 +14,7 @@ jobs:
       - run: |
           mkdir -p ruw/hoogte
           cat > q.txt <<'Q'
-          [out:json][timeout:180][bbox:45.45,6.58,45.60,6.84];
+          [out:json][timeout:180][bbox:45.45,6.58,45.66,6.90];
           (way["aerialway"];way["piste:type"];relation["piste:type"];node["aerialway"="station"];way["railway"="funicular"];);
           out body geom;
           Q
@@ -22,12 +22,13 @@ jobs:
             if curl -sf -m 240 -A 'familie-naardesneeuw (+https://github.com/snzt-terlet/familie-naardesneeuw)' --data-urlencode data@q.txt "$u" -o ruw/osm.json && python3 -c "import json;assert len(json.load(open('ruw/osm.json'))['elements'])>100"; then echo "$u"; break; fi
           done
           for n in statics dynamics; do curl -sf -A 'familie-naardesneeuw' "https://ouvertures.la-plagne.com/datas_$n.json" -o "ruw/$n.json"; done
+          curl -sf -A 'tiaraski-2027 (+https://github.com/snzt-terlet/tiaraski-2027)' 'https://bulletin.lumiplan.pro/bulletin.php?station=les-arcs&region=alpes&pays=france&lang=fr' -o ruw/arcs.html || true
           python3 - <<'P'
           import math,urllib.request
           z=13
           def t(lat,lon):
               n=2**z;r=math.radians(lat);return int((lon+180)/360*n),int((1-math.asinh(math.tan(r))/math.pi)/2*n)
-          x0,y1=t(45.45,6.58);x1,y0=t(45.60,6.84)
+          x0,y1=t(45.45,6.58);x1,y0=t(45.66,6.90)
           for x in range(x0,x1+1):
               for y in range(y0,y1+1):
                   urllib.request.urlretrieve(f'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png',f'ruw/hoogte/{x}_{y}.png')
