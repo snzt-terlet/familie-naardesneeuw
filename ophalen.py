@@ -36,6 +36,10 @@ def main(stat, dyn):
     sleutel = {(norm(l['naam']), l['type']): f"{l['naam']}|{l['type']}" for s in D['sectoren'] for l in s['liften']}
     nu = {q['id']: q for q in dyn['poi']}
     dicht, uren, n, op = {}, {}, 0, 0
+    status = {}   # per piste en lift, voor de routezoeker: '1 09:05 - 16:30' is open, '0 ...' is dicht
+    for q in dyn['poi']:
+        for x in q.get('lifts', []) + q.get('trails', []):
+            status[x['id']] = f"{int(x['openingStatus'] == 'OPEN')} {' / '.join(x.get('openings') or [])}".strip()
     pistes = {k: [0, 0] for k in KLEUR.values()}
     for p in stat['poi']:
         q = nu.get(p['id'], {}); ls = {l['id']: l for l in q.get('lifts', [])}; ts = {t['id']: t for t in q.get('trails', [])}
@@ -55,7 +59,7 @@ def main(stat, dyn):
     for s in dyn.get('snow', []):
         if s['id'] in NIVEAU: sneeuw[NIVEAU[s['id']]] = s.get('snowTotal')
         if s.get('avalanche') in LAWINE: gevaar.append(LAWINE[s['avalanche']])
-    return dict(sneeuw=sneeuw, lawine=max(gevaar, default=None), pistes=pistes, liften_open=op, liften_totaal=n, dicht=dicht, uren=uren)
+    return dict(sneeuw=sneeuw, lawine=max(gevaar, default=None), pistes=pistes, liften_open=op, liften_totaal=n, dicht=dicht, uren=uren, status=status)
 
 if __name__ == '__main__':
     print(json.dumps(main(haal('statics'), haal('dynamics')), ensure_ascii=False))

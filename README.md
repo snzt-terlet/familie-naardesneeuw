@@ -15,3 +15,7 @@ Sneeuw-app voor La Plagne.
 De taak in `.github/workflows/stand.yml` werkt `data.json` van december tot en met april overdag elk uur bij, met `ophalen.py` en `bijwerken.py`. Kloppen de aantallen niet, dan verandert er niets en stuurt GitHub een foutmelding. Na 60 dagen zonder activiteit zet GitHub zo'n taak uit; zet hem dan aan het begin van het seizoen weer aan onder **Actions**.
 
 Op de iPhone: open de link in Safari en kies **Deel > Zet op beginscherm**.
+
+## Route naar huis
+
+`route.html` zoekt de snelste route over open pistes en liften. `netwerk.json` is het netwerk van pistes en liften, gemaakt met `netwerk_bouwen.py` uit OpenStreetMap (© OpenStreetMap-bijdragers, ODbL), de lijst van La Plagne en Terrain Tiles (Mapzen/AWS) voor de hoogte. De plek van je huisje wordt alleen in je eigen browser bewaard. De kaart gebruikt Leaflet (map `leaflet`).

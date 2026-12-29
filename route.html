@@ -1,0 +1,73 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Route naar huis – Familie Naardesneeuw 27</title>
+<meta name="theme-color" content="#1560bd"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icoon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap"><link rel="stylesheet" href="leaflet/leaflet.css"><style>
+:root{color-scheme:light dark;--lucht:light-dark(#dcecfb,#16293f);--wolk:light-dark(#53606e,#d5dde6);--bg:light-dark(#fff,#0e1f33);--ink:light-dark(#10243c,#eef5fc);--mute:light-dark(#4b6078,#a9bfd6);--line:light-dark(#d3e1ee,#2b435e);--sky:light-dark(#1560bd,#0f478e);--berg:light-dark(#1560bd,#7db8ff);--mid:light-dark(#0d8a86,#5fd3cc);--dal:light-dark(#d9400f,#ff8a5c);--soft:light-dark(#e8f2fc,#17304d);--dicht:light-dark(#c9184a,#ff7d98)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif}
+header{background:var(--sky);color:#fff;padding:10px 0 14px}header a{color:#fff;display:inline-flex;align-items:center;min-height:44px}h1,h2{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}h1{font-size:34px}h2{font-size:28px;margin-top:24px}
+.w{max-width:760px;margin:auto;padding:0 16px}p{margin:8px 0}.m{color:var(--mute);font-size:15px}a{color:var(--berg)}
+button{font:600 17px Barlow,sans-serif;min-height:48px;padding:10px 14px;border:1.5px solid var(--berg);background:none;color:var(--berg);border-radius:6px;cursor:pointer}button[aria-pressed=true],#ga{background:var(--sky);color:#fff;border-color:var(--sky)}#ga{width:100%;font-size:20px;min-height:58px;margin:14px 0 6px}:focus-visible{outline:3px solid var(--dal);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}.row button{flex:1 1 auto}#kaart{height:min(56vh,480px);margin:12px 0;border-radius:8px;z-index:0;border:1px solid var(--line)}
+#tip{background:var(--sky);color:#fff;padding:10px 14px;border-radius:6px;font-weight:600}.let{border:2px solid var(--dicht);border-radius:8px;padding:10px 14px;margin:12px 0}.let p{margin:2px 0}
+ol{list-style:none;margin:12px 0;padding:0}li{display:grid;grid-template-columns:36px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}li b{display:block;font-weight:600}li small{color:var(--mute);font-size:15px;display:block}li small.w1{color:var(--dicht);font-weight:600}li>span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.t{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700}.t.lift{border-radius:6px;background:#53606e}.t.rest{background:none;color:var(--ink);border:2px solid var(--mute)}
+.k0{background:#1d8a45}.k1{background:#2067c9}.k2{background:#d01f2e}.k3{background:#1b1b1b;box-shadow:0 0 0 1.5px #fff}label{display:flex;gap:12px;align-items:center;min-height:48px}label input{width:24px;height:24px}fieldset{border:0;padding:0;margin:14px 0 0}legend{padding:0;font-weight:600}.speld{font-size:30px;line-height:34px;text-align:center;filter:drop-shadow(0 1px 2px #000)}.leaflet-control-attribution{font-size:11px}
+</style></head><body>
+<header><div class="w"><a href="./">‹ Terug naar de app</a><h1>Snelste route naar je huisje</h1></div></header>
+<main class="w"><p id="tip" role="status">Gegevens laden…</p>
+<button id="ga" hidden>Breng me naar huis</button>
+<div id="kaart" role="application" aria-label="Kaart met pistes en liften"></div>
+<div class="row"><button id="bhuis" aria-pressed="false">Plek van huisje kiezen</button><button id="bstart" aria-pressed="false">Andere startplek kiezen</button></div>
+<div id="uit" aria-live="polite"></div>
+<fieldset><legend>Moeilijkste piste die je wilt nemen</legend><div class="row" id="kleur"><button data-k="0">Groen</button><button data-k="1">Blauw</button><button data-k="2">Rood</button><button data-k="3">Zwart</button></div></fieldset>
+<label><input type="checkbox" id="alles"> Thuis uitproberen: doe alsof alles open is</label>
+<h2>Goed om te weten</h2>
+<p>De route is een hulpmiddel. De borden op de piste, afzettingen en aanwijzingen van de pistedienst gaan altijd voor.</p>
+<p class="m">Of een piste of lift open is, wordt overdag ongeveer elk uur opgehaald bij La Plagne en kan dus intussen veranderd zijn. De tijden zijn een schatting: een rustig tempo en een paar minuten wachten per lift. Je hebt bereik en gps nodig.</p>
+<p class="m">De plek van je huisje blijft alleen op deze telefoon bewaard. <button id="wis" style="min-height:44px;font-size:15px;padding:6px 10px">Plek wissen</button></p>
+<p class="m">Pistes en liften: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-bijdragers</a>. Status: <a href="https://ouvertures.la-plagne.com/">La Plagne</a>. In geval van nood: bel 112.</p>
+</main>
+<script src="leaflet/leaflet.js"></script><script src="route.js"></script><script type="module">
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const bew={lees(k){try{return JSON.parse(localStorage.getItem('route-'+k))}catch{return null}},zet(k,v){try{v==null?localStorage.removeItem('route-'+k):localStorage.setItem('route-'+k,JSON.stringify(v))}catch{}}};
+const KL=['groene','blauwe','rode','zwarte'],HEX=['#1d8a45','#2067c9','#d01f2e','#1b1b1b'];
+let N,status=null,stand=null,huis=bew.lees('huis'),start=null,gps=null,kies=null,kleur=bew.lees('kleur')??1,bezig=false;
+const map=L.map('kaart').setView([45.515,6.69],12);L.control.scale({imperial:false}).addTo(map);map.attributionControl.setPrefix('');
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap'}).addTo(map);
+const net=L.layerGroup().addTo(map),laag=L.layerGroup().addTo(map),punt=L.layerGroup().addTo(map);
+const speld=(t,p,n)=>L.marker(p,{icon:L.divIcon({className:'speld',html:t,iconSize:[34,34],iconAnchor:[17,32]}),alt:n,title:n,keyboard:false});
+const punten=()=>{punt.clearLayers();if(huis)speld('🏠',huis,'Huisje').addTo(punt);if(start)speld('📍',start,'Gekozen startplek').addTo(punt);if(gps)L.circleMarker(gps,{radius:8,color:'#fff',weight:3,fillColor:'#1a73e8',fillOpacity:1}).addTo(punt)};
+const tip=t=>{$('tip').textContent=t};
+const rust=()=>{tip(kies==='huis'?'Tik op de kaart waar je huisje staat. Zoom in voor de precieze plek.':kies==='start'?'Tik op de kaart waar je wilt beginnen.':!huis?'Kies eerst de plek van je huisje.':start?'Je begint bij de gekozen speld. Tik op “Breng me naar huis”.':'Tik op “Breng me naar huis”. De app gebruikt dan je gps-positie.');$('ga').hidden=!huis||!!kies;$('bhuis').setAttribute('aria-pressed',kies==='huis');$('bstart').setAttribute('aria-pressed',kies==='start');$('bhuis').textContent=huis?'Plek van huisje wijzigen':'Plek van huisje kiezen';$('bstart').textContent=start?'Weer gps gebruiken':'Andere startplek kiezen'};
+const leeg=()=>{laag.clearLayers();$('uit').innerHTML=''};
+map.on('click',e=>{if(!kies)return;const p=[e.latlng.lat,e.latlng.lng];if(kies==='huis'){huis=p;bew.zet('huis',p)}else start=p;kies=null;leeg();punten();rust()});
+$('bhuis').onclick=()=>{kies=kies==='huis'?null:'huis';rust()};
+$('bstart').onclick=()=>{if(start){start=null;kies=null;leeg();punten()}else kies=kies==='start'?null:'start';rust()};
+$('wis').onclick=()=>{huis=null;bew.zet('huis',null);kies=null;leeg();punten();rust();scrollTo({top:0})};
+const kn=()=>document.querySelectorAll('#kleur button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===kleur));kn();
+let laatst=null;$('kleur').onclick=e=>{const b=e.target.closest('button');if(!b)return;kleur=+b.dataset.k;bew.zet('kleur',kleur);kn();if(laatst)reken(laatst,false)};
+$('alles').onchange=()=>{if(laatst)reken(laatst,false)};
+const nuFr=()=>{const [u,m]=new Date().toLocaleTimeString('nl-NL',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit',hour12:false}).split(':');return +u%24*60+ +m},klok=m=>`${Math.floor(m/60)%24}:${String(Math.floor(m%60)).padStart(2,'0')}`,duur=s=>{const m=Math.max(1,Math.round(s/60));return m<60?m+' min':Math.floor(m/60)+' u '+String(m%60).padStart(2,'0')},ver=m=>m<1000?Math.round(m/10)*10+' m':(m/1000).toFixed(1).replace('.',',')+' km';
+const net_naam=s=>s===s.toUpperCase()?s.toLowerCase().replace(/(^|[ '-])(\p{L})/gu,(a,b,c)=>b+c.toUpperCase()):s;
+const oudheid=()=>stand?(Date.now()-new Date(stand))/6e4:1e9;
+async function haal(){try{const j=await lees();status={};for(const[k,v]of Object.entries(j.status||{}))status[k]=[v[0]==='1',v.slice(2)];if(!j.status)status=null;stand=j.bijgewerkt}catch{}}
+const lees=async()=>{for(const u of['https://raw.githubusercontent.com/snzt-terlet/familie-naardesneeuw/main/data.json','data.json'])try{const r=await fetch(u,{cache:'no-cache'});if(r.ok){const j=await r.json();if(j.status)return j}}catch{}throw 0};
+const plek=()=>new Promise((ok,nee)=>{if(!navigator.geolocation)return nee({code:0});navigator.geolocation.getCurrentPosition(p=>ok(p),nee,{enableHighAccuracy:true,timeout:20000,maximumAge:10000})});
+$('ga').onclick=async()=>{if(bezig)return;bezig=true;leeg();$('ga').disabled=true;try{let van=start,ruw=0;if(!van){tip('Je positie bepalen…');try{const p=await plek();van=gps=[p.coords.latitude,p.coords.longitude];ruw=p.coords.accuracy;punten()}catch(e){tip(e.code===1?'De app mag je locatie niet zien. Geef toestemming in je browser, of kies zelf een startplek.':'Je positie is niet gevonden. Probeer het buiten opnieuw, of kies zelf een startplek.');return}}
+ if(oudheid()>20){tip('Laatste stand van pistes en liften ophalen…');await haal()}rust();reken({van,ruw},true)}finally{bezig=false;$('ga').disabled=false}};
+function reken(q,schuif){laatst=q;const alles=$('alles').checked;leeg();
+ if(!alles&&!status){$('uit').innerHTML='<div class="let"><p>De stand van pistes en liften is nu niet op te halen. Daarom maak ik geen route. Probeer het zo nog eens.</p></div>';return}
+ const o={van:q.van,naar:huis,status,nu:nuFr(),alles};let k=kleur,r=Route.zoek(N,{...o,kleur:k});while(r.fout==='geen'&&k<3)r=Route.zoek(N,{...o,kleur:++k});
+ if(r.fout){const vroeg=!alles&&!Route.zoek(N,{...o,kleur:3,alles:true}).fout;$('uit').innerHTML='<div class="let"><p><b>Geen route gevonden</b></p><p>'+(r.fout==='startver'?'Je bent te ver van de pistes van La Plagne. Kies op de kaart een startplek om het uit te proberen.':r.fout==='huisver'?'De plek van je huisje ligt meer dan 1,5 km van de pistes. Kies een plek dichter bij de lift of piste.':vroeg?'Met de pistes en liften die nu open zijn, kom je niet op ski’s bij je huisje. Vraag bij een lift of het toeristenbureau naar de bus. Wil je alleen kijken hoe het werkt, zet dan onderaan “Thuis uitproberen” aan.':'Vanaf deze plek is geen route bekend. Kies een startplek op een piste in de buurt.')+'</p></div>';if(schuif)$('uit').scrollIntoView({behavior:'smooth',block:'nearest'});return}
+ const g=L.featureGroup();for(const s of r.stappen){const l=s.lijn.concat(s.na||[]).map(p=>[p[0],p[1]]),c=s.soort==='piste'?HEX[s.kleur]:s.soort==='lift'?'#e67700':'#444';L.polyline(l,{color:'#fff',weight:10,opacity:.9}).addTo(g);L.polyline(l,{color:c,weight:6,dashArray:s.soort==='piste'?null:s.soort==='lift'?'12 8':'2 9'}).addTo(g)}g.addTo(laag);map.fitBounds(g.getBounds(),{padding:[24,24]});
+ const w=[],od=oudheid();if(alles)w.push('Dit is een proefroute: de app doet alsof alles open is. Gebruik hem niet op de piste.');else if(od>150)w.push('Let op: de stand van pistes en liften is van '+new Date(stand).toLocaleString('nl-NL',{timeZone:'Europe/Paris',weekday:'long',hour:'2-digit',minute:'2-digit'})+'. Controleer de borden.');
+ if(k>kleur)w.push(`Zonder ${KL[k]} piste is er nu geen route. Deze route gaat dus over een moeilijkere kleur dan je koos.`);if(q.ruw>100)w.push('Je gps is nu onnauwkeurig ('+Math.round(q.ruw)+' m). Kijk op de kaart of het begin klopt.');
+ const li=(t,c,b,s,tijd,rood)=>`<li><span class="t ${c}" aria-hidden="true">${t}</span><span><b>${E(b)}</b>${s?`<small>${E(s)}</small>`:''}${rood?`<small class="w1">${E(rood)}</small>`:''}</span><span>${tijd}</span></li>`;
+ $('uit').innerHTML=(w.length?`<div class="let">${w.map(x=>`<p>${E(x)}</p>`).join('')}</div>`:'')+`<h2>Ongeveer ${duur(r.sec)}, thuis rond ${klok(nuFr()+r.sec/60)}</h2><ol>`+r.stappen.map(s=>{const n=net_naam(s.naam||'');
+  if(s.soort==='piste')return li('↘','k'+s.kleur,n?`${n}`:`Naamloze ${KL[s.kleur]} piste`,`${KL[s.kleur]} piste, ${ver(s.m)}`,duur(s.sec),s.onbekend&&!alles?'Niet bekend of deze open is':'');
+  if(s.soort==='lift')return li(s.neer?'↓':'↑','lift',`${n}`,`${s.type}${s.neer?' naar beneden':''}${s.sluit<2000?', sluit om '+klok(s.sluit):''}`,duur(s.sec),s.neer?'Vraag bij de lift of je mee naar beneden mag':!alles&&s.marge<25?'Krap: deze lift sluit bijna':'');
+  return li('•','rest',s.soort==='huis'?'Lopen naar je huisje':s.soort==='start'?'Naar de dichtstbijzijnde piste of lift':'Oversteken',ver(s.m),duur(s.sec))}).join('')+`</ol><p class="m">${alles||!stand?'':'Stand van pistes en liften: '+new Date(stand).toLocaleTimeString('nl-NL',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'})+' uur. '}Ga je ergens anders heen? Tik opnieuw op “Breng me naar huis”.</p>`;
+ if(schuif)$('kaart').scrollIntoView({behavior:'smooth',block:'start'})}
+punten();
+Promise.all([fetch('netwerk.json').then(r=>{if(!r.ok)throw 0;return r.json()}),haal()]).then(([n])=>{N=Route.maak(n);const c=L.canvas({padding:.3});for(const p of N.pistes)L.polyline(p[4].map(i=>N.p[i].slice(0,2)),{renderer:c,interactive:false,color:HEX[p[1]],weight:2,opacity:.65}).addTo(net);for(const l of N.liften)L.polyline(l[4].map(i=>N.p[i].slice(0,2)),{renderer:c,interactive:false,color:'#555',weight:2,dashArray:'6 4',opacity:.8}).addTo(net);if(!huis)kies='huis';rust();if(huis)map.setView(huis,13)}).catch(()=>tip('De kaartgegevens konden niet worden geladen. Ververs de pagina.'));
+</script></body></html>

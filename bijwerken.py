@@ -38,6 +38,7 @@ for k, l in L.items():
 for k, u in S.get('uren', {}).items(): L[k]['uren'] = str(u)[:40]
 D['hoogte']['nu'] = [r for r in D['hoogte']['nu'] if not r['v'] and r['d'] < dag] + [dict(d=dag, **{k: S['sneeuw'][k] for k in ('berg', 'midden', 'dal')}, v=False)]
 D['lawine'] = S['lawine']; D['pistes'] = {k: S['pistes'][k] for k in ('groen', 'blauw', 'rood', 'zwart')}
+if S.get('status'): D['status'] = S['status']
 D['bijgewerkt'] = nu.isoformat(timespec='seconds')
 P.write_text(json.dumps(D, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 print(f"Opgeslagen: {dag}, {S['liften_open']}/{len(L)} liften open, sneeuw {S['sneeuw']}")
